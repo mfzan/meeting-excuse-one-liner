@@ -32,7 +32,7 @@ The shortlist:
   dog did not just eat the homework, he read it and agreed with the
   sender. The dog-ate-my-homework setup is familiar, but the twist -- the
   dog doing the sender a favour -- is fresh, and the line spends every word
-  on the joke. Its one weak spot is tightness: at 82 characters it is a
+  on the joke. Its one weak spot is tightness: at 79 characters it is a
   full sentence, not a snap, but nothing in it is wasted.
 * "My dog ate my meeting invite, so I have no idea when the meeting is."
   -- Also a real excuse and believable, but the punchline is only
